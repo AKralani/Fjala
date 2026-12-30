@@ -1,0 +1,23 @@
+1
+00:00:01,000 --> 00:00:03,900
+Hai chiuso il cancello a chiave?
+
+2
+00:00:04,000 --> 00:00:06,900
+Pensavo avessi tu la chiave.
+
+3
+00:00:07,000 --> 00:00:09,900
+No, l'ho data a Mira.
+
+4
+00:00:10,000 --> 00:00:12,900
+Allora come ha fatto a entrare?
+
+5
+00:00:13,000 --> 00:00:15,900
+Dalla porta sul retro.
+
+6
+00:00:16,000 --> 00:00:18,900
+Ecco perché ci sono impronte di fango.

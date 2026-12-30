@@ -1,0 +1,32 @@
+{
+  "name": "fjala",
+  "version": "0.1.0-beta.1",
+  "description": "Local multi-source translation and subtitle review",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/cueChecks.test.mjs",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "Fjala contributors",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "flag-icons": "^7.10.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

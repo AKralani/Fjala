@@ -1,0 +1,45 @@
+# Local state, credentials and models
+/.runtime/
+/data/
+/subtitles/
+/release/
+/.local/
+*.gguf
+*.safetensors
+*.sqlite*
+*.db
+*.log
+*.srt
+!/examples/gate.en.srt
+!/examples/gate.it.srt
+!/examples/gate.es.srt
+*.zip
+*.part
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build products
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private research tools, kept outside the distributed application
+/albanian_benchmark.py
+/albanian_report.py
+/gtx_episode.py
+/gtx_report.py
+/nllb_baseline.py
+/qwen_episode.py
+/qwen_report.*
+/subtitle_*.py

@@ -1,0 +1,23 @@
+1
+00:00:01,000 --> 00:00:03,900
+Did you lock the gate?
+
+2
+00:00:04,000 --> 00:00:06,900
+I thought you had the key.
+
+3
+00:00:07,000 --> 00:00:09,900
+No, I gave it to Mira.
+
+4
+00:00:10,000 --> 00:00:12,900
+Then how did she get in?
+
+5
+00:00:13,000 --> 00:00:15,900
+Through the back door.
+
+6
+00:00:16,000 --> 00:00:18,900
+That explains the muddy footprints.

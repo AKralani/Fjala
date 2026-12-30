@@ -1,0 +1,23 @@
+1
+00:00:01,000 --> 00:00:03,900
+¿Cerraste la verja con llave?
+
+2
+00:00:04,000 --> 00:00:06,900
+Creía que tú tenías la llave.
+
+3
+00:00:07,000 --> 00:00:09,900
+No, se la di a Mira.
+
+4
+00:00:10,000 --> 00:00:12,900
+Entonces, ¿cómo entró ella?
+
+5
+00:00:13,000 --> 00:00:15,900
+Por la puerta de atrás.
+
+6
+00:00:16,000 --> 00:00:18,900
+Eso explica las huellas de barro.
